@@ -1,0 +1,1 @@
+In server.js, I utilised the Post and Get requests.
