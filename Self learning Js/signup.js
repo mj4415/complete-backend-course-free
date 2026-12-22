@@ -28,7 +28,7 @@ document.querySelector("form").addEventListener("submit", function(event) {
 
     // Redirect
     if (emailValid && hasUpper && hasLower && hasNumber && longEnough) {
-        window.location.href = "banking.html";
+        window.location.href = "home.js";
     }
 
 });
