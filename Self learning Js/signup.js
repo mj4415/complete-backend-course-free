@@ -28,7 +28,11 @@ document.querySelector("form").addEventListener("submit", function(event) {
 
     // Redirect
     if (emailValid && hasUpper && hasLower && hasNumber && longEnough) {
-        window.location.href = "home.js";
+
+        localStorage.setItem("email", email.value);
+        localStorage.setItem("signedUp", "true");
+
+        window.location.href = "home.html";
     }
 
 });
